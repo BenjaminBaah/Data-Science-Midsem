@@ -1,0 +1,385 @@
+{
+  "shape": [
+    839,
+    12
+  ],
+  "columns": [
+    "PassengerId",
+    "Survived",
+    "Pclass",
+    "Name",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Ticket",
+    "Fare",
+    "Cabin",
+    "Embarked"
+  ],
+  "dtypes": {
+    "PassengerId": "int64",
+    "Survived": "int64",
+    "Pclass": "int64",
+    "Name": "object",
+    "Sex": "object",
+    "Age": "float64",
+    "SibSp": "int64",
+    "Parch": "int64",
+    "Ticket": "object",
+    "Fare": "float64",
+    "Cabin": "object",
+    "Embarked": "object"
+  },
+  "head": [
+    {
+      "PassengerId": 1,
+      "Survived": 0,
+      "Pclass": 3,
+      "Name": "Braund, Mr. Owen Harris",
+      "Sex": "male",
+      "Age": 22.0,
+      "SibSp": 1,
+      "Parch": 0,
+      "Ticket": "A/5 21171",
+      "Fare": 7.25,
+      "Cabin": NaN,
+      "Embarked": "S"
+    },
+    {
+      "PassengerId": 2,
+      "Survived": 1,
+      "Pclass": 1,
+      "Name": "Cumings, Mrs. John Bradley (Florence Briggs Thayer)",
+      "Sex": "female",
+      "Age": 38.0,
+      "SibSp": 1,
+      "Parch": 0,
+      "Ticket": "PC 17599",
+      "Fare": 71.2833,
+      "Cabin": "C85",
+      "Embarked": "C"
+    },
+    {
+      "PassengerId": 3,
+      "Survived": 1,
+      "Pclass": 3,
+      "Name": "Heikkinen, Miss. Laina",
+      "Sex": "female",
+      "Age": 26.0,
+      "SibSp": 0,
+      "Parch": 0,
+      "Ticket": "STON/O2. 3101282",
+      "Fare": 7.925,
+      "Cabin": NaN,
+      "Embarked": "S"
+    },
+    {
+      "PassengerId": 4,
+      "Survived": 1,
+      "Pclass": 1,
+      "Name": "Futrelle, Mrs. Jacques Heath (Lily May Peel)",
+      "Sex": "female",
+      "Age": 35.0,
+      "SibSp": 1,
+      "Parch": 0,
+      "Ticket": "113803",
+      "Fare": 53.1,
+      "Cabin": "C123",
+      "Embarked": "S"
+    },
+    {
+      "PassengerId": 5,
+      "Survived": 0,
+      "Pclass": 3,
+      "Name": "Allen, Mr. William Henry",
+      "Sex": "male",
+      "Age": 35.0,
+      "SibSp": 0,
+      "Parch": 0,
+      "Ticket": "373450",
+      "Fare": 8.05,
+      "Cabin": NaN,
+      "Embarked": "S"
+    }
+  ],
+  "missing_before": [
+    {
+      "column": "Age",
+      "missing_count": 169,
+      "missing_pct": 20.14
+    },
+    {
+      "column": "Cabin",
+      "missing_count": 646,
+      "missing_pct": 77.0
+    },
+    {
+      "column": "Embarked",
+      "missing_count": 2,
+      "missing_pct": 0.24
+    }
+  ],
+  "duplicates": 0,
+  "age_imputed_count": 169,
+  "embarked_imputed_count": 2,
+  "embarked_mode": "S",
+  "cabin_missing_pct": 77.0,
+  "missing_after_total": 0,
+  "shape_after_clean": [
+    839,
+    11
+  ],
+  "describe_numeric": {
+    "PassengerId": {
+      "count": 839.0,
+      "mean": 420.0,
+      "std": 242.343,
+      "min": 1.0,
+      "25%": 210.5,
+      "50%": 420.0,
+      "75%": 629.5,
+      "max": 839.0
+    },
+    "Survived": {
+      "count": 839.0,
+      "mean": 0.385,
+      "std": 0.487,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "Pclass": {
+      "count": 839.0,
+      "mean": 2.31,
+      "std": 0.836,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0
+    },
+    "Age": {
+      "count": 839.0,
+      "mean": 29.151,
+      "std": 13.367,
+      "min": 0.42,
+      "25%": 21.5,
+      "50%": 26.0,
+      "75%": 36.0,
+      "max": 80.0
+    },
+    "SibSp": {
+      "count": 839.0,
+      "mean": 0.517,
+      "std": 1.061,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 8.0
+    },
+    "Parch": {
+      "count": 839.0,
+      "mean": 0.375,
+      "std": 0.796,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 6.0
+    },
+    "Fare": {
+      "count": 839.0,
+      "mean": 32.663,
+      "std": 50.705,
+      "min": 0.0,
+      "25%": 7.91,
+      "50%": 14.458,
+      "75%": 31.275,
+      "max": 512.329
+    }
+  },
+  "frequency": {
+    "Survived": {
+      "counts": {
+        "0": 516,
+        "1": 323
+      },
+      "pct": {
+        "0": 61.5,
+        "1": 38.5
+      }
+    },
+    "Pclass": {
+      "counts": {
+        "1": 203,
+        "2": 173,
+        "3": 463
+      },
+      "pct": {
+        "1": 24.2,
+        "2": 20.62,
+        "3": 55.18
+      }
+    },
+    "Sex": {
+      "counts": {
+        "female": 293,
+        "male": 546
+      },
+      "pct": {
+        "female": 34.92,
+        "male": 65.08
+      }
+    },
+    "Embarked": {
+      "counts": {
+        "C": 155,
+        "Q": 75,
+        "S": 609
+      },
+      "pct": {
+        "C": 18.47,
+        "Q": 8.94,
+        "S": 72.59
+      }
+    }
+  },
+  "survival_rate_pct": 38.5,
+  "survival_by_sex": {
+    "female": 74.4,
+    "male": 19.23
+  },
+  "survival_by_class": {
+    "1": 61.58,
+    "2": 47.98,
+    "3": 24.84
+  },
+  "corr_matrix": {
+    "Survived": {
+      "Survived": 1.0,
+      "Pclass": -0.323,
+      "Age": -0.071,
+      "SibSp": -0.026,
+      "Parch": 0.085,
+      "Fare": 0.255
+    },
+    "Pclass": {
+      "Survived": -0.323,
+      "Pclass": 1.0,
+      "Age": -0.424,
+      "SibSp": 0.075,
+      "Parch": 0.006,
+      "Fare": -0.556
+    },
+    "Age": {
+      "Survived": -0.071,
+      "Pclass": -0.424,
+      "Age": 1.0,
+      "SibSp": -0.261,
+      "Parch": -0.182,
+      "Fare": 0.12
+    },
+    "SibSp": {
+      "Survived": -0.026,
+      "Pclass": 0.075,
+      "Age": -0.261,
+      "SibSp": 1.0,
+      "Parch": 0.42,
+      "Fare": 0.153
+    },
+    "Parch": {
+      "Survived": 0.085,
+      "Pclass": 0.006,
+      "Age": -0.182,
+      "SibSp": 0.42,
+      "Parch": 1.0,
+      "Fare": 0.217
+    },
+    "Fare": {
+      "Survived": 0.255,
+      "Pclass": -0.556,
+      "Age": 0.12,
+      "SibSp": 0.153,
+      "Parch": 0.217,
+      "Fare": 1.0
+    }
+  },
+  "strongest_positive": {
+    "pair": [
+      "SibSp",
+      "Parch"
+    ],
+    "value": 0.42
+  },
+  "strongest_negative": {
+    "pair": [
+      "Pclass",
+      "Fare"
+    ],
+    "value": -0.556
+  },
+  "features_used": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "train_size": 671,
+  "test_size": 168,
+  "accuracy": 0.7976,
+  "confusion_matrix": [
+    [
+      91,
+      12
+    ],
+    [
+      22,
+      43
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.8053097345132744,
+      "recall": 0.883495145631068,
+      "f1-score": 0.8425925925925926,
+      "support": 103.0
+    },
+    "1": {
+      "precision": 0.7818181818181819,
+      "recall": 0.6615384615384615,
+      "f1-score": 0.7166666666666667,
+      "support": 65.0
+    },
+    "accuracy": 0.7976190476190477,
+    "macro avg": {
+      "precision": 0.7935639581657281,
+      "recall": 0.7725168035847647,
+      "f1-score": 0.7796296296296297,
+      "support": 168.0
+    },
+    "weighted avg": {
+      "precision": 0.7962207409110065,
+      "recall": 0.7976190476190477,
+      "f1-score": 0.7938712522045857,
+      "support": 168.0
+    }
+  },
+  "coefficients": {
+    "Pclass": -0.9973,
+    "Age": -0.6035,
+    "SibSp": -0.3166,
+    "Embarked_S": -0.0923,
+    "Parch": -0.0194,
+    "Embarked_Q": 0.0687,
+    "Fare": 0.1026,
+    "Sex": 1.2837
+  }
+}
